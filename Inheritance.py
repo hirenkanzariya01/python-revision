@@ -48,7 +48,6 @@
 
 # ? multi level inheritance
 
-
 # class pion:
 #     p_name = "raju kaka"
 #     salary = 25000
@@ -80,3 +79,54 @@
 
 # c = Clark()
 # print(c.get_data())
+
+
+# ? hirarchical Inheritance
+
+
+# class Father:
+#     money = 35000
+#     car = "swift"
+#     bike = "r12"
+
+#     def p_class_m():
+#         print("this is parent class method")
+
+
+# class child_1(Father):
+#     pass
+
+
+# class child_2(Father):
+#     pass
+
+
+# c1 = child_1
+# c2 = child_2
+# print(c1.money)
+# print(c2.car)
+
+
+# hybrid inheritance
+# class grand_father:
+#     def g_f():
+#         print("This is grand father method")
+
+
+# class Father(grand_father):
+#     def f_m():
+#         print("this is father method")
+
+
+# class Mother(grand_father):
+#     def m_m():
+#         print("This is mother method ")
+
+
+# class Son(Father, Mother):
+#     def son():
+#         print("this son method")
+
+
+# s = Son
+# s.g_f()
